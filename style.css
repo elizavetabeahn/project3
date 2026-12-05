@@ -1,4 +1,12 @@
-html, body {
+@import url('https://fonts.googleapis.com/css2?family=Cherry+Swash:wght@400;700&display=swap');
+
+html{
+  font-family: Cherry Swash;
+  font-weight: 400px;
+  font-style: normal;
+}
+
+body {
   margin: 0;
   padding: 0;
 }

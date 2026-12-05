@@ -1,7 +1,36 @@
-html, body {
-  margin: 0;
-  padding: 0;
+@import url('https://fonts.googleapis.com/css2?family=Cherry+Swash:wght@400;700&display=swap');
+
+html{
+  font-family: Cherry Swash;
+  font-weight: 400px;
+  font-style: normal;
 }
+
+body {
+  margin: 0;
+  padding: 1%;
+}
+
+p {
+  text-align: left;
+  font-family: ;
+}
+
+h1 {
+  text-align: left;
+  color: rgb(14, 106, 17);
+}
+
+h2 {
+  text-align: left;
+  color: rgb(14, 106, 17);
+}
+
+h3 {
+  text-align: left;
+  color: rgb(14, 106, 17);
+}
+
 canvas {
   display: block;
 }
