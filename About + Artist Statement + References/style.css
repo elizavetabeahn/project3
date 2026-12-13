@@ -4,6 +4,8 @@ html{
   font-family: Cherry Swash;
   font-weight: 400px;
   font-style: normal;
+  background-color: beige;
+  border: thick double #ab730b;
 }
 
 body {

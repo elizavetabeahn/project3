@@ -4,6 +4,8 @@ html{
   font-family: Cherry Swash;
   font-weight: 400px;
   font-style: normal;
+  background-color: beige;
+  border: thick double #ab730b;
 }
 
 body {
@@ -13,4 +15,18 @@ body {
 }
 canvas {
   display: block;
+  border: 4mm ridge rgba(219, 161, 26, 0.668);
+}
+
+img {
+  max-width: 15%;
+  height: auto;
+}
+
+button {
+  background-color: rgb(107, 206, 92);
+  color: rgb(55, 127, 24);
+  padding: 5px 10px;
+  font-size: 12px;
+  font-weight: 400;
 }
